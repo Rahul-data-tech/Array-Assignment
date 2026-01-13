@@ -1,0 +1,226 @@
+/* Task 1 */
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+.container {
+  width: 350px;
+  margin: 50px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 5px;
+}
+
+input {
+  padding: 6px;
+  width: 65%;
+}
+
+button {
+  padding: 6px 10px;
+  margin-left: 4px;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px;
+  background: #eee;
+  margin-bottom: 8px;
+  border-radius: 4px;
+}
+
+.delete-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  cursor: pointer;
+}
+
+/* Hover effect for delete button */
+.delete-btn:hover {
+  background-color: #0056b3;
+}
+
+
+/* task 2 */
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+}
+
+.container {
+  width: 350px;
+  margin: 50px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 5px;
+}
+
+input {
+  padding: 6px;
+  width: 65%;
+}
+
+button {
+  padding: 6px 10px;
+  margin-left: 4px;
+  cursor: pointer;
+}
+
+.result {
+  margin-top: 15px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  background-color: #fafafa;
+}
+
+/* task 3 */
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+}
+
+.container {
+  width: 360px;
+  margin: 50px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 5px;
+}
+
+input {
+  padding: 6px;
+  width: 65%;
+}
+
+button {
+  padding: 6px 10px;
+  margin-left: 4px;
+  cursor: pointer;
+}
+
+#arrayDisplay {
+  margin-top: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.array-item {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: #eee;
+}
+
+/* Highlight matched value */
+.highlight {
+  background-color: yellow;
+  font-weight: bold;
+}
+
+
+/* Task 4 */
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+}
+
+.container {
+  width: 400px;
+  margin: 50px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 5px;
+}
+
+input {
+  padding: 6px;
+  width: 60%;
+}
+
+button {
+  padding: 6px 10px;
+  margin: 5px 2px;
+  cursor: pointer;
+}
+
+.result-box {
+  margin-top: 15px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  background-color: #fafafa;
+}
+
+#evenNumbers {
+  color: green;
+}
+
+#oddNumbers {
+  color: red;
+}
+
+/* Task 5 */
+
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+}
+
+.container {
+  width: 350px;
+  margin: 50px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 5px;
+}
+
+input {
+  padding: 6px;
+  width: 65%;
+}
+
+button {
+  padding: 6px 10px;
+  margin: 5px 2px;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+}
+
+li {
+  padding: 8px;
+}
+
+/* Alternating row colors */
+li:nth-child(even) {
+  background-color: #f0f0f0;
+}
+
+li:nth-child(odd) {
+  background-color: #e0e0e0;
+}
+
+/* Hover effect */
+li:hover {
+  background-color: #cce5ff;
+}

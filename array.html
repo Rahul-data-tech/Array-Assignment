@@ -1,0 +1,92 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array assignment</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <!-- task 1 -->
+      <div class="container">
+    <h2>1. To-Do List Manager</h2>
+
+    <input type="text" id="taskInput" placeholder="Enter a task" />
+    <button onclick="addTask()">Add Task</button>
+    <button onclick="clearAll()">Clear All</button>
+
+    <ul id="taskList"></ul>
+  </div>
+
+  <!-- task 2 -->
+
+    <div class="container">
+    <h2>2. Student Marks Calculator</h2>
+
+    <input type="number" id="markInput" placeholder="Enter a mark" />
+    <button onclick="addMark()">Add Mark</button>
+    <button onclick="calculate()">Calculate</button>
+    <button onclick="resetAll()">Reset</button>
+
+    <div class="result">
+      <p>Total Marks: <span id="total">0</span></p>
+      <p>Average Marks: <span id="average">0</span></p>
+      <p>Highest Mark: <span id="highest">0</span></p>
+      <p>Lowest Mark: <span id="lowest">0</span></p>
+    </div>
+  </div>
+
+  <!-- task 3 -->
+
+  <div class="container">
+    <h2>3. Search in an Array</h2>
+
+    <input type="text" id="searchInput" placeholder="Enter value to search" />
+    <button onclick="searchValue()">Search</button>
+
+    <p id="message"></p>
+
+    <div id="arrayDisplay"></div>
+  </div>
+
+  <!-- Task 4 -->
+
+    <div class="container">
+    <h2>4. Filter Even and Odd Numbers</h2>
+
+    <input type="number" id="numberInput" placeholder="Enter a number" />
+
+    <button onclick="addNumber()">Add Number</button>
+    <button onclick="showEven()">Show Even</button>
+    <button onclick="showOdd()">Show Odd</button>
+    <button onclick="clearAll()">Clear</button>
+
+    <div class="result-box">
+      <h4>Even Numbers</h4>
+      <div id="evenNumbers"></div>
+    </div>
+
+    <div class="result-box">
+      <h4>Odd Numbers</h4>
+      <div id="oddNumbers"></div>
+    </div>
+  </div>
+
+  <!-- Task 5 -->
+  
+   <div class="container">
+    <h2>5. Sort Names Alphabetically</h2>
+
+    <input type="text" id="nameInput" placeholder="Enter a name" />
+
+    <button onclick="addName()">Add Name</button>
+    <button onclick="sortNames()">Sort</button>
+    <button onclick="resetAll()">Reset</button>
+
+    <ul id="nameList"></ul>
+  </div>
+
+  <script src="array.js"></script>
+</body>
+</html>
